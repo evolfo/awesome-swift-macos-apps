@@ -1033,7 +1033,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Topkit](https://github.com/taimansulimani/topkit) <img align="bottom" height="13" src="https://badgen.net/github/stars/taimansulimani/topkit?style=flat&label=" /> - Özelleştirilebilir genel kısayollarla kopyala/yapıştır, sunum yapma ve açıklamalı ekran görüntüsü ile video kaydetme için menü çubuğu aracı.
 - [Sitch](https://github.com/phalladar/Sitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/phalladar/Sitch?style=flat&label=" /> - Ücretsiz Skitch alternatifi: kısayol tuşuyla yakalama, ikonik ok, bulanıklaştırma ve doğrudan Slack'e yapıştırma.
 - [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-Screenshot?style=flat&label=" /> - Açıklama ekleme ve isteğe bağlı Google Drive yükleme özelliğine sahip menü çubuğu ekran görüntüsü aracı.
-- [OhMyShot](https://github.com/MMFoundation/OhMyShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/MMFoundation/OhMyShot?style=flat&label=" /> - Ekran görüntüleri, kaydırmalı yakalama, açıklama ekleme, sabitleme, Studio otomatik yakınlaştırmalı ekran kaydı ve cihaz içi OCR için yerel menü çubuğu aracı. ([Homepage](https://www.ohmyshot.org/))
+- [OhMyShot](https://github.com/MMFoundation/OhMyShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/MMFoundation/OhMyShot?style=flat&label=" /> - Ekran görüntüsü alma, kaydırmalı yakalama, açıklama ekleme, görüntü sabitleme, ekran kaydı, Studio ile yakınlaştırmalı düzenleme ve cihaz içi OCR sunan menü çubuğu aracı (DMG paketi Apple silicon ve macOS 15 veya üzerini gerektirir). ([Homepage](https://www.ohmyshot.org/))
 
 ## IDE
 

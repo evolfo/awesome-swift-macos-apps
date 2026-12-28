@@ -1071,6 +1071,7 @@
 - [Topkit](https://github.com/taimansulimani/topkit) <img align="bottom" height="13" src="https://badgen.net/github/stars/taimansulimani/topkit?style=flat&label=" /> - 菜单栏工具，支持复制粘贴、演示标注，以及录制带标注的截图与视频，并可自定义全局快捷键。
 - [Sitch](https://github.com/phalladar/Sitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/phalladar/Sitch?style=flat&label=" /> - 免费的开源 Skitch 替代品：快捷键截屏、加上标志性箭头、模糊敏感信息，一键粘贴到 Slack。
 - [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-Screenshot?style=flat&label=" /> - 菜单栏截图工具，支持标注和按需上传至 Google 云端硬盘。
+- [OhMyShot](https://github.com/MMFoundation/OhMyShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/MMFoundation/OhMyShot?style=flat&label=" /> - 集截图、滚动截图、标注、贴图、录屏、Studio 缩放编辑与端侧 OCR 于一体的菜单栏工具（DMG 安装包要求 Apple 芯片和 macOS 15 或更高版本）。([Homepage](https://www.ohmyshot.org/))
 - [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-printscreen?style=flat&label=" /> - 区域截图工具，提供箭头、方框、画笔、荧光笔和文字标注，选区时冻结屏幕，缩略图可直接拖拽。
 - [screen2gif](https://github.com/bubble-wu/screen2gif) <img align="bottom" height="13" src="https://badgen.net/github/stars/bubble-wu/screen2gif?style=flat&label=" /> - 菜单栏应用和命令行工具，将屏幕录制转换为 GIF，保留变化帧、缩短停顿并自动裁剪。
 
